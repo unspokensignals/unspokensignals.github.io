@@ -12,14 +12,17 @@
 </head>
 <body>
 <h1>Shorts uploader</h1>
-<p>Shorts uploader is a personal tool that uploads short videos produced by its owner to the owner's own
+<p>Shorts uploader is a personal tool that uploads and schedules short videos produced by its owner to the owner's own
 YouTube channel, using the YouTube Data API.</p>
 <p>It is not a public service: only the owner of the channel uses it and signs in with their Google account.
 It does not access, store or share data of any other user.</p>
 <h2>What it does</h2>
 <ul>
   <li>Uploads a video file with its title, description and visibility (public, unlisted, private or scheduled) to the owner's channel.</li>
-  <li>Nothing else: it does not read comments, subscribers, analytics or other channels.</li>
+  <li>Optionally sets the video's thumbnail.</li>
+  <li>Reads back the status of the videos it uploaded, to confirm that they are scheduled and then published.</li>
+  <li>Posts one comment from the owner's channel under each of those videos once it is public.</li>
+  <li>Nothing else: it does not edit or delete videos or comments, and does not read comments, subscribers, analytics or other channels.</li>
 </ul>
 <p>By using this tool you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
 <footer>

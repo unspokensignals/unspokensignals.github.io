@@ -13,9 +13,9 @@
 </head>
 <body>
 <h1>Privacy policy</h1>
-<p>Last updated: 25 December 2026</p>
-<p>Shorts uploader ("the app") is a personal tool used only by its owner to upload their own videos to their own
-YouTube channel. This page explains what data the app uses.</p>
+<p>Last updated: 26 December 2026</p>
+<p>Shorts uploader ("the app") is a personal tool used only by its owner to upload and schedule their own
+videos on their own YouTube channel. This page explains what data the app uses.</p>
 
 <h2>YouTube API Services</h2>
 <p>The app uses YouTube API Services. By using the app you agree to the
@@ -23,14 +23,28 @@ YouTube channel. This page explains what data the app uses.</p>
 described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
 <h2>Data the app accesses</h2>
-<p>The app asks only for the <code>youtube.upload</code> permission. With it, the app uploads video files and
-their title, description and visibility settings to the signed-in user's channel. It does not read any other
-data from the Google or YouTube account.</p>
+<p>The app asks for two permissions on the signed-in user's channel:</p>
+<ul>
+  <li><code>youtube.upload</code>: to upload video files with their title, description, tags, visibility and
+  publication time, and optionally a thumbnail.</li>
+  <li><code>youtube.force-ssl</code>: to read back the status of the videos the app itself uploaded (visibility,
+  scheduled publication time, processing state), and to post one comment, written by the app for its owner, under
+  each of those videos once it is public.</li>
+</ul>
+<p>The second permission would technically allow more, such as editing or deleting videos and comments. The app
+does not do any of that. It does not read comments, subscribers, analytics or any other data from the Google or
+YouTube account.</p>
 
 <h2>Data the app stores</h2>
 <p>The app stores the OAuth authorization token locally, on the owner's own computer and server, so that it can
-upload without asking to sign in every time. For each uploaded video it keeps the video ID and link, to avoid
-uploading the same video twice. No data is sent to third parties, sold or used for advertising.</p>
+work without asking to sign in every time. For each uploaded video it keeps the video ID, link, title, publication
+time and status, and the text of the comment until it is posted, to avoid uploading or commenting twice and to
+choose the next free publication time.</p>
+
+<h2>Data sharing</h2>
+<p>After each run the app can send its owner a notification through Telegram, in the owner's own private chat. It
+contains the video's title, ID, link, publication time and the outcome of the upload, never the authorization
+token. No other data from YouTube is shared with third parties, and none is sold or used for advertising.</p>
 
 <h2>Revoking access and deleting data</h2>
 <p>You can revoke the app's access at any time from the
